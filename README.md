@@ -3,7 +3,7 @@
 
 ## Project Proposal Template:
 cvbbbc
-### Project Title or Name of the Application	: Bunkin’ Burgers
+### Project Title or Name of the Application	: Bunkin' Burgers
 ### Section			   	      : 9-Sodium
 ### Group Members			    : Abrojena, Ancheta, Santos
 ### Date (Proposal Date)  : December 22, 2026
@@ -70,7 +70,8 @@ The Game and User classes have a one-to-one association where each game session 
 
 The target audience for this application are aspiring entrepreneurs and gamers as this application is designed with entertainment, experience, and education in mind.
 
-
+Class Diagram Photo:
+https://drive.google.com/file/d/19Oe6x-M1H34ODVzIEw4E8MR5fxn6NpCu/view?usp=drivesdk
 
 ### Goals:
 
